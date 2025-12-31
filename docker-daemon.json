@@ -1,0 +1,9 @@
+{
+  "registry-mirrors": [
+    "https://docker.m.daocloud.io",
+    "https://docker.mirrors.ustc.edu.cn",
+    "https://registry.docker-cn.com",
+    "https://hub-mirror.c.163.com"
+  ],
+  "dns": ["8.8.8.8", "114.114.114.114"]
+}
